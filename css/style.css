@@ -1,0 +1,416 @@
+/* create css variable  */
+:root {
+  /* --main: #009688;
+  --hover: #00786c; */
+  --main: #0298db;
+  --hover: #0179af;
+  --blue: #092032;
+  --gray: #516171;
+  --white: #fff;
+  --gradient-1: linear-gradient(
+    rgba(9, 121, 196, 0.603),
+    rgba(9, 58, 218, 0.4)
+  );
+  --overlay: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4));
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.2;
+  color: var(--gray);
+  transition: all 0.2s linear !important;
+}
+
+html {
+  scroll-padding-top: 3rem;
+  scroll-behavior: smooth;
+}
+html::-webkit-scrollbar {
+  width: 8px;
+}
+html::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+html::-webkit-scrollbar-thumb {
+  background-color: var(--main);
+  border-radius: 20px;
+}
+
+/* apply properties for headeing tags  */
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-weight: 700 !important;
+  color: var(--blue);
+}
+a {
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 500;
+}
+img {
+  width: 100%;
+}
+
+section {
+  padding: 60px 0;
+}
+
+.bg-cover {
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* top nav  */
+.top_nav {
+  background-color: var(--main);
+  padding: 5px 0;
+}
+
+.top_nav p {
+  margin-bottom: 0;
+  display: inline-block;
+  margin-right: 20px;
+  color: var(--white);
+}
+
+.top_nav i,
+.top_nav span {
+  vertical-align: middle;
+  font-size: 14px;
+}
+
+/* social icon style  */
+.social_icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 100%;
+  color: var(--white);
+  transition: all 0.5s ease;
+}
+
+.social_icons a:hover {
+  background-color: var(--hover);
+}
+
+/* navbar  */
+.navbar {
+  box-shadow: 0px 6px 30px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: var(--blue);
+  font-size: 26px;
+}
+
+.navbar-brand span {
+  color: var(--main);
+}
+.btn {
+  padding: 5px 16px;
+}
+
+.btn-brand {
+  background-color: var(--main);
+  color: var(--white);
+  border-color: var(--main);
+}
+.btn-brand:hover {
+  background-color: var(--hover);
+  color: var(--white);
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--main);
+}
+
+/* slider part */
+/* slide-1  */
+.slide1 {
+  background-image: var(--overlay), url("../images/bg1.jpeg");
+}
+/* slide-2  */
+.slide2 {
+  background-image: var(--overlay), url("../images/bg4.jpeg");
+}
+/* slide-3  */
+.slide3 {
+  background-image: var(--overlay), url("../images/hr.jpeg");
+}
+/* slide-4  */
+.slide4 {
+  background-image: var(--overlay), url("../images/education-training.jpeg");
+}
+
+/* slide-5  */
+.slide5 {
+  background-image: var(--overlay), url("../images/csr.jpeg");
+}
+
+/* slide-6  */
+.slide6 {
+  background-image: var(--overlay), url("../images/management.jpeg");
+}
+/* text shadow  */
+
+.ts {
+  text-shadow: 0 0.2rem 1rem rgba(0, 0, 0, 0.3);
+  text-transform: uppercase;
+}
+
+/* owl-corousel dots  */
+.owl-prev,
+.owl-next {
+  position: absolute;
+  top: 50%;
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  text-align: center !important;
+  text-transform: capitalize !important;
+  margin-top: -35px !important;
+  background-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.owl-prev:hover,
+.owl-next:hover {
+  background-color: var(--main) !important;
+}
+
+.owl-prev {
+  left: 20px;
+}
+.owl-next {
+  right: 20px;
+}
+
+/* about section  */
+
+.info {
+  display: flex;
+  align-items: center;
+}
+.info i {
+  font-size: 70px;
+  color: var(--main);
+  margin-right: 20px;
+}
+.info h2 {
+  font-size: 16px;
+  text-transform: uppercase;
+}
+.info p {
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+/* counter secion  */
+#counter {
+  background-image: var(--gradient-1), url("../images/management.jpeg");
+  padding: 5rem 0;
+}
+
+#counter .display-4,
+#counter p {
+  color: var(--white);
+  text-transform: capitalize;
+}
+#counter .display-4 {
+  font-weight: 700;
+}
+
+/* services section  */
+.intro {
+  margin-bottom: 40px;
+}
+.box i {
+  font-size: 70px;
+  color: var(--main);
+}
+.intro h4 {
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--main);
+  text-transform: uppercase;
+}
+.intro p {
+  max-width: 500px;
+  margin: auto;
+}
+.box {
+  padding: 30px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  border-radius: 5px;
+  background-color: var(--white);
+}
+
+#service h4 {
+  margin-top: 10px;
+}
+
+/* project  */
+.project {
+  position: relative;
+}
+.project .overlay {
+  position: absolute;
+  width: 100%;
+  height: 240px;
+  bottom: 0;
+  left: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(9, 32, 50, 0),
+    rgba(9, 32, 50, 0.8)
+  );
+}
+
+.project .content {
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  padding: 32px;
+}
+
+.project h2 {
+  color: var(--white);
+  text-transform: capitalize;
+}
+.project p {
+  color: var(--white);
+  text-transform: capitalize;
+}
+.owl-dot.active span {
+  background-color: var(--main) !important;
+}
+
+/* team section  */
+.team_member .img_wrape {
+  height: 15rem;
+  position: relative;
+  overflow: hidden;
+}
+.team_member .img_wrape img {
+  width: 100%;
+  height: 100%;
+}
+
+.team_member .img_wrape .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #00968794;
+  opacity: 0;
+  transition: all 0.5s ease;
+}
+
+.team_member .img_wrape:hover .overlay {
+  opacity: 1;
+}
+
+/* reviews section  */
+#reviews {
+  background-image: var(--gradient-1), url("../images/bg4.jpeg");
+}
+.rev {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.rev img {
+  width: 70px !important;
+  height: 70px;
+  border-radius: 50%;
+  margin: 10px auto;
+}
+
+.rev h2,
+.rev p {
+  color: var(--white);
+  text-transform: capitalize;
+}
+
+.rev p {
+  line-height: 1.5;
+}
+
+.rev h4 {
+  text-transform: uppercase;
+}
+
+/* blogs section  */
+
+.img {
+  position: relative;
+  height: 15rem;
+}
+.img img {
+  width: 100%;
+  height: 100%;
+}
+.img h4 {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  text-transform: capitalize;
+  background-color: var(--main);
+  color: var(--white);
+  padding: 5px 10px;
+  font-size: 15px;
+  border-radius: 25px;
+  transition: all 0.5s ease;
+}
+
+.img h4:hover {
+  background-color: var(--hover);
+}
+
+#blog .content h2 {
+  text-transform: capitalize;
+  font-size: 18px;
+  margin: 10px 0 5px;
+  color: var(--main);
+}
+
+/* footer section  */
+footer {
+  padding: 40px 0 20px;
+  background-image: var(--gradient-1), url("../images/bg4.jpeg");
+  text-align: center;
+}
+
+footer .navbar-brand {
+  color: var(--white);
+  margin: 10px 0;
+}
+.footer-top .social_icons i {
+  font-size: 20px;
+}
+.footer-bottom {
+  margin-top: 20px;
+  border-top: 1px solid #ffffff4d;
+  padding-top: 20px;
+}
+
+/* model  */
+.form-control.active,
+.form-control:focus {
+  box-shadow: none;
+  border-color: var(--main);
+}
